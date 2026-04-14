@@ -54,7 +54,7 @@ go build -o mboxextractor
 ./mboxextractor
 ```
 
-On Windows a pre-built `mboxextractor.exe` binary is also available from the [Releases](https://github.com/yourusername/MBoxExtractor/releases) page.
+On Windows a pre-built `mboxextractor.exe` binary is also available from the [Releases](https://github.com/scottsloane/MBoxExtractor/releases) page.
 
 ### Test
 
