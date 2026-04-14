@@ -1,0 +1,38 @@
+# Binary
+mboxextractor
+mboxextractor.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Go
+vendor/
+
+# Fyne
+fyne-cross/
+
+# AI Tools
+.cursor
+.openai
+.azureml
+.mlpipeline
+.claude
+.cache
+.hf
+.huggingface
+.venv
+venv/
+.env
+env/
+.conda
+model_store
+checkpoints
